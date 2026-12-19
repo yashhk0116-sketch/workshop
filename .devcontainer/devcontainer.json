@@ -1,0 +1,17 @@
+{
+  // Used only by GitHub Codespaces: Python 3.12 in the browser, for laptops that can't run it.
+  "name": "Career Prep Agent",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "postCreateCommand": "pip3 install --user --no-warn-script-location -r requirements.txt && ([ -f .env ] || cp .env.example .env)",
+  // pip installs commands such as streamlit here, so put it on the PATH
+  "remoteEnv": { "PATH": "${containerEnv:PATH}:/home/vscode/.local/bin" },
+  "containerEnv": {
+    // Lets the resume upload work through the Codespaces web address
+    "STREAMLIT_SERVER_ENABLE_XSRF_PROTECTION": "false"
+  },
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": { "label": "Career Prep Agent", "onAutoForward": "openBrowser" }
+  },
+  "customizations": { "vscode": { "extensions": ["ms-python.python"] } }
+}

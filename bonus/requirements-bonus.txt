@@ -1,0 +1,2 @@
+# Only for the MCP bonus:  pip install -r bonus/requirements-bonus.txt
+mcp==2.3.0

@@ -1,0 +1,35 @@
+{
+  "name": "Priya Sharma (sample)",
+  "company": "Zoho",
+  "role": "Software Developer",
+  "score": 54,
+  "matches": [
+    {"skill": "Python", "importance": "must", "level": "strong", "proof": "Built a Flask API for college event registrations"},
+    {"skill": "SQL", "importance": "must", "level": "strong", "proof": "Designed the MySQL database for the hostel complaints portal"},
+    {"skill": "DSA", "importance": "must", "level": "partial", "proof": "Core subjects: Data Structures, Algorithms, DBMS, Operating Systems"},
+    {"skill": "System design", "importance": "must", "level": "missing", "proof": ""},
+    {"skill": "Git", "importance": "nice", "level": "strong", "proof": "Managed the team's GitHub repo for the final-year project"},
+    {"skill": "REST APIs", "importance": "nice", "level": "partial", "proof": "Web: Flask, HTML, CSS, JavaScript, REST"},
+    {"skill": "Docker", "importance": "nice", "level": "missing", "proof": ""},
+    {"skill": "Cloud", "importance": "nice", "level": "missing", "proof": ""}
+  ],
+  "plan": [
+    "Day 1: DSA: arrays and strings. Solve 5 easy problems.",
+    "Day 2: DSA: graphs. Learn BFS and DFS, then solve 3 problems.",
+    "Day 3: System design basics: design a URL shortener on paper.",
+    "Day 4: SQL: joins and indexes. Explain your hostel portal's database aloud.",
+    "Day 5: REST: add login to your Flask API, then put that line on your resume.",
+    "Day 6: Docker: put the Flask app in a container and push it to GitHub.",
+    "Day 7: Mock interview: answer the 5 questions aloud and record yourself."
+  ],
+  "questions": [
+    {"q": "Walk me through your Flask events API. How did you design the endpoints?", "why": "It is your strongest project, so the interview will probably start here."},
+    {"q": "Check whether a path exists between two nodes in a graph.", "why": "Coding rounds test DSA, and graphs are one of your gaps."},
+    {"q": "How would you design a URL shortener?", "why": "It tests system design, your biggest gap."},
+    {"q": "Write a query that finds the second-highest salary in a table.", "why": "SQL is on your resume, so expect a hands-on check."},
+    {"q": "Your resume lists REST. How would you secure an API?", "why": "Skills that are only listed, with no project behind them, get probed."}
+  ],
+  "message": "Hi, I'm Priya, a final-year CSE student. I built a Flask API for college event registrations and designed the MySQL database for our hostel complaints portal. I'm preparing for the Software Developer role at Zoho, and this week I'm working on system design and graph problems. Could I share my resume with you? Thank you for your time. Priya",
+  "sources": [],
+  "wider": false
+}
